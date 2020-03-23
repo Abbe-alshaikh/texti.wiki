@@ -3,6 +3,6 @@
 * **Projektplanering** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Kravspecifikation)
 * **Vision** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Vision)
 * **Krav** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Kravspecifikation)
-* **Arkitektur** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Kravspecifikation)
+* **Arkitektur** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Arkitektur)
 * **Design-Utveckling-Implementation-Drift** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Kravspecifikation)
 * **Test** [se länk](https://github.com/Abbe-alshaikh/texti/wiki/Kravspecifikation)
