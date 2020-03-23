@@ -2,7 +2,7 @@
 
 * **Projektplanering**
 * **Vision**
-* **Krav**
+* **Krav** {se länk}(https://github.com/Abbe-alshaikh/texti/wiki/Kravspecifikation)
 * **Arkitektur**
 * **Design-Utveckling-Implementation-Drift**
 * **Test**
