@@ -1,1 +1,1 @@
-..
+![](https://github.com/Abbe-alshaikh/texti/blob/master/Wiki-files/image.png)
