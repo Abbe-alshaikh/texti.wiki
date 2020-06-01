@@ -1,3 +1,3 @@
-![Architecture](https://github.com/Abbe-alshaikh/texti/blob/master/Wiki-files/arkitektur0.png)
+![Architecture](https://structurizr.com/share/52451)
 
 
